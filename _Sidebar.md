@@ -10,6 +10,7 @@
 </details>
 <h1>식고수 질문게시판</h1>
 <ul>
+<li><a href="">글목록</a></li>
 <li><a href="">게시글</a></li>
 <li><a href="">댓글</a></li>
 </ul>

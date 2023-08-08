@@ -11,7 +11,7 @@
 </ul>
 <h1>식고수 신청</h1>
 <ul>
-<li><a href="">게시글 작성</a></li>
+<li><a href="https://github.com/ijaeu/sunnyProject/wiki/%EC%8B%9D%EA%B3%A0%EC%88%98-%EC%8B%A0%EC%B2%AD">게시글 작성</a></li>
 
 </ul>
 <h1>관리자 페이지</h1>
